@@ -1,0 +1,42 @@
+{
+  "name": "@impulsemail/cli",
+  "version": "1.1.0",
+  "description": "Official zero-dependency CLI for ImpulseMail: doctor checks, single/batch sending, Domain Shield & MTA-STS, logs, webhooks, React Email/MJML/Mustache templates & local preview, and CI placement gates.",
+  "type": "module",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ImpulseHosting/impulsemail-cli.git"
+  },
+  "homepage": "https://docs.impulsemail.io/developers/sdks",
+  "author": "Practical Objects, LLC dba Impulse Hosting <support@impulsehosting.com>",
+  "keywords": [
+    "impulsemail",
+    "email",
+    "smtp",
+    "dmarc",
+    "mta-sts",
+    "react-email",
+    "mjml",
+    "templates",
+    "cli",
+    "deliverability"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "impulsemail": "bin/impulsemail.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test.mjs"
+  }
+}
